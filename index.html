@@ -66,7 +66,7 @@
 <main>
 <div class="card">
   <h1>Fart Raft Privacy Policy</h1>
-  <p class="meta">Effective date: 10 November 2026 &middot; Developer: RedGrapesGames</p>
+  <p class="meta">Effective date: 15 November 2026 &middot; Developer: RedGrapesGames</p>
 
   <p>This policy explains what information the game <strong>Fart Raft</strong> (the "game"), made by
   <strong>RedGrapesGames</strong> ("we", "us"), collects, how it is used and shared, and the choices you have.
@@ -82,6 +82,8 @@
         It is sent live to the other players and is not recorded or stored by us.</li>
       <li>Ads are shown by Google AdMob, which uses your device's advertising ID. Where the law requires it, you are
         asked for consent first.</li>
+      <li>The game sends anonymous play statistics (how long and in which mode people play, how much data online games
+        use, ads shown). They don't say who you are.</li>
       <li>We do not sell your personal information.</li>
     </ul>
   </div>
@@ -104,6 +106,13 @@
   Android ID itself never leaves your phone, and we store only a hash of what it sends. We use it only to give your
   player back to the same device. It is not used for ads and is never combined with your advertising ID.</p>
 
+  <h3>Google Play Games sign-in (optional, Android)</h3>
+  <p>On Android you can sign in to Google Play Games, so that you keep your nickname, tag and results on any phone
+  signed in to the same Google account. If you sign in, the game asks Google Play for a one-time code and sends it to
+  our server, which asks Google for your Play Games player ID (an ID Google gives you for games; we don't receive your
+  email address, real name or Google password). We store only a hash of that ID, and use it only to give your player
+  back to you. Signing in is not needed to play; you can play without it.</p>
+
   <h3>Game results and progress</h3>
   <p>When you finish the course, the game sends the result to our server:</p>
   <ul>
@@ -118,7 +127,7 @@
 
   <h3>Multiplayer</h3>
   <p>When you host or join an online game, the game uses Unity Gaming Services: an anonymous sign-in that gives your
-  device a random player ID, Unity Lobby to look up 4-digit join codes, and Unity Relay to connect the players. To
+  device a random player ID, Unity Lobby to list public games, and Unity Relay to connect the players. To
   route the game's traffic these services process your device's IP address. When you play over local Wi-Fi, your
   device's local network address is shared with the other devices in the game. In both cases your nickname is shared
   with the other players in the game.</p>
@@ -138,6 +147,16 @@
   personalisation in your device's settings (on Android: Settings &gt; Google &gt; Ads, or Settings &gt; Privacy &gt;
   Ads).</p>
 
+  <h3>Anonymous play statistics</h3>
+  <p>So we can see how the game is played and what running it costs, the game counts, for each game you play: the
+  mode (solo, with bots, local Wi-Fi or online), how long it lasted, how many players were on the raft, how much data
+  an online game sent and received, how long voice chat was on, the number of deaths and finishes, and how many ads
+  were shown. It also counts each device once a day that it is used. These counts carry only the type of device (for
+  example Android), the hour they are from and, for online games, the region of Unity's server. They do not include
+  your nickname, tag, device code, advertising ID or IP address, and our server only keeps them added up with
+  everyone else's, hour by hour, so they can't be traced back to you. The game sends them from the menus, never
+  during a game.</p>
+
   <h3>Settings on your device</h3>
   <p>Your settings, such as sound and music volume, camera distance and the layout of the touch controls, are saved
   only on your device. They are not sent to us.</p>
@@ -149,7 +168,7 @@
 
   <h3>What we don't collect</h3>
   <p>We don't collect your real name, email address, phone number, contacts, photos, files or precise location, and we
-  don't ask you to create an account or sign in.</p>
+  don't ask you to create an account (signing in to Google Play Games, above, is optional).</p>
 
   <h2>2. How we use the information</h2>
   <ul>
@@ -158,14 +177,15 @@
     <li>to keep track of your nickname changes;</li>
     <li>to connect multiplayer games and voice chat;</li>
     <li>to show ads, which keep the game free;</li>
+    <li>to understand, from anonymous totals, how much the game is played and what it costs to run;</li>
     <li>to keep the game working, fix problems and prevent cheating and abuse.</li>
   </ul>
 
   <h2>3. Who we share it with</h2>
   <p>We use the following service providers, which process data for us under their own privacy policies:</p>
   <ul>
-    <li><strong>Supabase</strong>, which hosts our database of nicknames, tags and leaderboard results (servers in the
-      European Union): <a href="https://supabase.com/privacy">supabase.com/privacy</a></li>
+    <li><strong>Supabase</strong>, which hosts our database of nicknames, tags, leaderboard results and the anonymous
+      play statistics (servers in the European Union): <a href="https://supabase.com/privacy">supabase.com/privacy</a></li>
     <li><strong>Unity Technologies</strong>, for anonymous sign-in, Lobby, Relay and Vivox voice chat:
       <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></li>
     <li><strong>Google</strong>, for AdMob ads, the consent tool and Google Play:
@@ -204,8 +224,8 @@
 
   <h2>7. Security</h2>
   <p>Information sent between the game and our services is encrypted in transit (HTTPS/TLS). Our database can't be read
-  or changed directly from the internet: the game can only add results through checked functions, and the device code
-  and recovery code are stored only as hashes. No method of storing or sending information is completely secure, but we work to protect
+  or changed directly from the internet: the game can only add results through checked functions, and the device code,
+  recovery code and Play Games player ID are stored only as hashes. No method of storing or sending information is completely secure, but we work to protect
   yours.</p>
 
   <h2>8. International transfers</h2>
